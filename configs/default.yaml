@@ -1,0 +1,21 @@
+# Override fields with OmegaConf dotlist arguments, for example:
+# python scripts/01_build_splits.py data.split_strategy=temporal
+seed: 1234
+
+paths:
+  raw_root: data/raw/pdbbind_v2020
+  casf_core_list: data/raw/CASF-2016/coreset
+  processed_root: data/processed
+  splits_root: data/splits
+
+data:
+  source_set: general
+  split_strategy: random
+  val_fraction: 0.10
+  temporal_cutoff_year: 2016
+  pk_min: 0.0
+  pk_max: 16.0
+
+logging:
+  level: INFO
+  run_dir: runs

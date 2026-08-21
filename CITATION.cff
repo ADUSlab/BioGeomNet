@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the following work."
+title: "BioGeomNet"
+authors:
+  - family-names: "Balcı"
+    given-names: "Mehmet Ali"
+  - family-names: "Akgüller"
+    given-names: "Ömer"
+version: 0.1.0
+license: MIT
+preferred-citation:
+  type: article
+  title: "BioGeomNet: An Interpretable and Parameter-Efficient Framework Integrating Discrete Differential Geometry, Persistent Homology and Equivariant Message Passing for Protein-Ligand Binding Affinity Prediction"
+  authors:
+    - family-names: "Balcı"
+      given-names: "Mehmet Ali"
+    - family-names: "Akgüller"
+      given-names: "Ömer"
+  year: 2026

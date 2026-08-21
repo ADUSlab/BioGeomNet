@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Trained checkpoints and run outputs
+runs/
+*.pt
+*.ckpt
+
+# Processed features and raw data (not redistributed)
+data/processed/
+data/raw/
+*.npz
+*.pdb
+*.mol2
+*.sdf
+
+.DS_Store
+.idea/
+.vscode/

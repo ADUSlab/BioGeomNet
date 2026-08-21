@@ -1,0 +1,15 @@
+# Core
+numpy>=1.24
+scipy>=1.11
+omegaconf>=2.3
+matplotlib>=3.7
+
+# Deep learning (install the build matching your CUDA/CPU setup)
+torch>=2.1
+torch-geometric>=2.4
+
+# Featurisation
+scikit-image>=0.22      # marching-cubes molecular surface (data/features/surface.py)
+gudhi>=3.8              # persistent homology / alpha complexes (data/features/topology.py)
+rdkit>=2023.9           # ligand parsing and Gasteiger charges (data/io.py)
+biopython>=1.81         # PDB parsing (data/io.py)
